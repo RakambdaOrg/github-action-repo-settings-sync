@@ -24,7 +24,7 @@
     "@octokit/types": "^18.0.0",
     "@stylistic/eslint-plugin": "^6.0.1",
     "@types/libsodium-wrappers": "^0.8.2",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.7",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.74.0",
     "@typescript/native": "npm:typescript@^7.0.2",
