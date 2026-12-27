@@ -12,7 +12,7 @@
     "@octokit/plugin-throttling": "^11.0.5",
     "ajv": "^8.20.0",
     "es-toolkit": "^1.54.0",
-    "libsodium-wrappers": "^0.8.4",
+    "libsodium-wrappers": "^0.9.0",
     "yaml": "^2.9.1"
   },
   "description": "Github Action to setup repository settings",
